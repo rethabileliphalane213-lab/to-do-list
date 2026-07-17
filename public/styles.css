@@ -1,0 +1,156 @@
+
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:"Poppins",sans-serif;
+}
+
+body{
+    min-height:100vh;
+    background:linear-gradient(135deg,#ece5d8,#d6c4ad);
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    padding:40px 20px;
+}
+
+
+
+header h1{
+    font-size:3rem;
+    color:#4d2d18;
+    margin-bottom:30px;
+    letter-spacing:2px;
+}
+
+
+
+#main{
+    width:100%;
+    max-width:650px;
+    min-height:350px;
+    background:#b98a56;
+    border-radius:20px;
+    padding:25px;
+    box-shadow:
+    0 15px 35px rgba(0,0,0,.25),
+    inset 0 0 10px rgba(255,255,255,.15);
+    border:8px solid #8b5a2b;
+}
+
+
+
+#main div{
+    background:white;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:15px;
+    padding:15px 18px;
+    margin-bottom:15px;
+    border-radius:12px;
+    box-shadow:0 5px 10px rgba(0,0,0,.1);
+    transition:.3s;
+}
+
+#main div:hover{
+    transform:translateY(-3px);
+}
+
+#main p{
+    flex:1;
+    color:#333;
+    font-size:1rem;
+    word-break:break-word;
+}
+
+#main input[type="checkbox"]{
+    width:20px;
+    height:20px;
+    cursor:pointer;
+}
+
+#main button{
+    padding:8px 18px;
+    border:none;
+    border-radius:8px;
+    background:#d9534f;
+    color:white;
+    cursor:pointer;
+    font-weight:600;
+    transition:.3s;
+}
+
+#main button:hover{
+    background:#b52d2a;
+}
+
+
+
+#add{
+    width:100%;
+    max-width:650px;
+    margin-top:30px;
+}
+
+form{
+    background:white;
+    padding:25px;
+    border-radius:15px;
+    box-shadow:0 10px 20px rgba(0,0,0,.15);
+}
+
+form h3{
+    color:#5b3419;
+    margin-bottom:15px;
+}
+
+#todo{
+    width:100%;
+    padding:14px;
+    border:2px solid #d7c2aa;
+    border-radius:10px;
+    font-size:1rem;
+    margin-bottom:15px;
+    outline:none;
+}
+
+#todo:focus{
+    border-color:#8b5a2b;
+}
+
+#btn{
+    width:100%;
+    padding:14px;
+    border:none;
+    border-radius:10px;
+    background:#8b5a2b;
+    color:white;
+    font-size:1rem;
+    font-weight:600;
+    cursor:pointer;
+    transition:.3s;
+}
+
+#btn:hover{
+    background:#6f431d;
+}
+
+
+
+@media(max-width:600px){
+
+    header h1{
+        font-size:2.2rem;
+    }
+
+    #main div{
+        flex-wrap:wrap;
+    }
+
+    #main button{
+        width:100%;
+    }
+}

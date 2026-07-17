@@ -4,6 +4,7 @@ const mainItems=document.getElementById("main")
 
 const todoArray=JSON.parse(localStorage.getItem("todo")) || []
 appendToMain()
+
 todoBtn.addEventListener("click",(event)=>{
     event.preventDefault()
     if(!todoInput.value){
@@ -13,7 +14,7 @@ todoBtn.addEventListener("click",(event)=>{
     todoArray.push(newItem)
     const stringfy=JSON.stringify(todoArray)
 localStorage.setItem("todo",stringfy)
-
+todoInput.value = ""; 
 appendToMain()
 
 })
